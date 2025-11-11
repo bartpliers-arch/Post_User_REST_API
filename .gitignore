@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.log
+
+# Flask / środowisko
+.env
+instance/
+config.py
+*.sqlite3
+*.db
+
+# IDE / edytory
+.vscode/
+.idea/
+*.swp
+
+# Testy
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Migracje (jeśli nie chcesz wrzucać historii migracji)
+migrations/
+
+# Systemowe
+.DS_Store
+Thumbs.db
